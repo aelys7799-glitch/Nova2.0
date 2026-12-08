@@ -1,0 +1,18 @@
+[project]
+name = "money-maker-agents"
+version = "0.1.0"
+description = "Suite d'agents IA (Mistral Agents SDK) : prospection, contenu, veille marché, appels d'offres."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents>=1.1.2,<1.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
